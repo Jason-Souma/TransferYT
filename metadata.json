@@ -1,0 +1,5 @@
+{
+  "name": "Playlist Sync: Spotify to YouTube Music",
+  "description": "A web application to transfer your Spotify playlists to YouTube Music. Authenticate with both services, provide a Spotify playlist URL, and let the app create a new playlist on your YouTube account with matching songs.",
+  "requestFramePermissions": []
+}
